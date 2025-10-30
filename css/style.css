@@ -1,0 +1,141 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    
+}
+body{
+    /* background-color: hsl(204, 43%, 93%); */
+    width: 1100px;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+}
+#container{
+    /* background-color: aquamarine; */
+    width: 600px;
+    height: 400px;
+    margin: 200px 400px;
+    border: 1px solid hsl(204, 43%, 93%);
+    border-radius: 10px;
+    padding: auto;
+    display: grid;
+
+    
+    
+    grid-template-columns: 6fr 6fr;
+    grid-template-rows: 5fr 7fr;
+
+    grid-template-areas: 
+    "upperboxarea upperboxarea"
+    "leftboxarea rightboxarea";
+}
+
+.upperbox{
+    grid-area: upperboxarea;
+    background-color: #fff;
+    
+}
+.leftbox{
+    grid-area: leftboxarea;
+    background-color: hsl(179, 60%, 52%);
+}
+.rightbox{
+    grid-area: rightboxarea;
+    background-color: hsl(179, 77%, 63%);
+}
+
+/* upperbox style */
+#container .upperbox{
+    margin: 25px;
+}
+.upperbox h2{
+color: hsl(179, 62%, 43%);
+font-size: 16px;
+}
+.upperbox h3{
+color: hsl(71, 73%, 54%);
+font-size: 14px;
+margin-bottom: 0;
+}
+.upperbox p{
+    color: hsl(218, 22%, 67%);
+    font-size: smaller;
+    margin-left: 0%;
+    margin-top: 0px;
+    height: 1px;
+}
+
+/* leftbox style */
+#container .leftbox 
+h3,
+.permonth,
+p {
+margin: 30px;
+color: hsl(204, 43%, 93%);
+/* margin-left: 40px; */
+}
+.leftbox .permonth{
+    display: flex;
+    width: 70%;
+    height: 30px;
+    margin-left: 0px;
+    align-items:baseline;
+    justify-content: baseline;
+}
+.leftbox h3{
+    height: 0px;
+    font-size: 16px;
+    margin-bottom: 0px;
+}
+ .leftbox .permonth .p1{
+    font-size: x-large;
+
+}
+.leftbox .permonth .p2{
+    margin-left: 0%;
+}
+.leftbox .button{
+    padding: 7px 80px;
+    margin-left: 50px;
+    background-color: hsl(71, 73%, 54%);
+    border: 1px solid hsl(71, 73%, 54%);
+    border-radius: 5px;
+}
+.leftbox p{
+    height: 7px;
+    font-size: smaller;
+}
+.leftbox a{
+    color: hsl(204, 43%, 93%);
+    text-decoration: none;
+}
+
+.rightbox h3{
+    font-size: 16px;
+    color: hsl(204, 43%, 93%);
+    margin: 25px;
+}
+.rightbox p{
+    font-size: smaller;
+}
+.leftbox {
+    border-bottom-left-radius: 10px;
+}
+.rightbox {
+    border-bottom-right-radius: 10px;
+}
+
+
+@media(max-width: 355px) {
+    #container {
+    
+    grid-template-columns: 6fr;
+    grid-template-rows: 4fr 4fr 4fr;
+
+
+grid-template-areas: 
+    "upperboxarea"
+    "leftboxarea"
+    "rightboxarea";
+    }
+}
